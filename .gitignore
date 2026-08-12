@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+
+# Built jars (published via GitHub Releases instead)
+dist/
+
+# Original Forge skeleton backup
+forge-backup/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

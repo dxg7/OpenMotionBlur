@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "openmotionblur",
+	"version": "${version}",
+	"name": "OMB",
+	"description": "Post-processing motion blur, compatible with the Vulkan renderer (VulkanMod).",
+	"authors": [
+		"OpenMotionBlur"
+	],
+	"license": "All Rights Reserved",
+	"icon": "assets/openmotionblur/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.openmotionblur.Openmotionblur"
+		],
+		"modmenu": [
+			"dev.openmotionblur.ModMenuIntegration"
+		]
+	},
+	"suggests": {
+		"modmenu": "*"
+	},
+	"mixins": [
+		"openmotionblur.client.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.2",
+		"minecraft": ">=1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
